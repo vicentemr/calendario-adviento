@@ -1,3 +1,4 @@
+import { pintarIlustracion } from "./ilustracion";
 import { Escena } from "./escena";
 import { prepararLimpieza } from "./limpiar";
 
@@ -6,6 +7,8 @@ interface Cupon {
   titulo: string;
   descripcion: string;
   condiciones?: string;
+  emoji?: string;
+  imagen?: string;
 }
 
 interface Datos {
@@ -107,6 +110,7 @@ function mostrarNota(dia: number) {
   const cupon = datos.cupones.find((c) => c.dia === dia);
   nota.querySelector(".nota-dia")!.textContent = `${dia} de diciembre`;
   nota.querySelector(".nota-titulo")!.textContent = cupon?.titulo ?? "Cupón por escribir";
+  pintarIlustracion(nota, cupon);
   nota.querySelector(".nota-texto")!.textContent =
     cupon?.descripcion ?? "Este cupón todavía está en camino.";
   const condiciones = nota.querySelector<HTMLElement>(".nota-condiciones")!;

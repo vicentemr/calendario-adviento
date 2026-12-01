@@ -1,8 +1,12 @@
+import { pintarIlustracion } from "./ilustracion";
+
 interface Cupon {
   dia: number;
   titulo: string;
   descripcion: string;
   condiciones?: string;
+  emoji?: string;
+  imagen?: string;
 }
 
 interface Datos {
@@ -203,6 +207,7 @@ function mostrarNota(dia: number, desde?: HTMLElement) {
   nota.classList.toggle("dorada", Boolean(nombre));
   nota.querySelector(".nota-dia")!.textContent = `${dia} de diciembre${nombre ? `, ${nombre}` : ""}`;
   nota.querySelector(".nota-titulo")!.textContent = cupon?.titulo ?? "Cupón por escribir";
+  pintarIlustracion(nota, cupon);
   nota.querySelector(".nota-texto")!.textContent =
     cupon?.descripcion ?? "Este cupón todavía está en camino.";
   const condiciones = nota.querySelector<HTMLElement>(".nota-condiciones")!;
