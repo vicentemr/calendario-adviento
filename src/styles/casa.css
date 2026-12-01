@@ -657,6 +657,16 @@ li:nth-child(31) .caja::after {
   box-shadow: 0 8px 18px -8px rgba(0, 0, 0, 0.45);
 }
 
+.nota-ilustracion img.emoji-imagen {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 @keyframes ilustracion-entra {
   from { opacity: 0; transform: scale(0.6) rotate(-8deg); }
 }

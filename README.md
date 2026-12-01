@@ -16,7 +16,7 @@ Los cuatro de la casa comparten `src/layouts/Casa.astro`, `src/scripts/casa.ts` 
 
 ## Editar el contenido
 
-- **Cupones:** `src/data/cupones.ts` — un objeto por día con `titulo`, `descripcion`, `condiciones` (opcional) y una ilustración bajo el título: `emoji` o `imagen` (una foto guardada en `public/cupones/`, p. ej. `"/cupones/masaje.jpg"`; si hay imagen, manda sobre el emoji). Los que hay son ejemplos.
+- **Cupones:** `src/data/cupones.ts` — un objeto por día con `titulo`, `descripcion`, `condiciones` (opcional) y una ilustración bajo el título: `emoji` (un emoji, o la ruta de un GIF/PNG cuadradito en `public/cupones/` como `"/cupones/inca-kola.gif"`, que se ve del tamaño de un emoji) o `imagen` (una foto guardada en `public/cupones/`, p. ej. `"/cupones/masaje.jpg"`; si hay imagen, manda sobre el emoji). Los que hay son ejemplos.
 - **Nombre, firma, año y nombres de los días especiales:** `src/data/config.ts`.
 - **Tamaño y lugar de cada casilla:** `src/data/cuadricula.ts`.
 
