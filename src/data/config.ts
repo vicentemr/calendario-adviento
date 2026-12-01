@@ -10,7 +10,7 @@ export const config = {
    * TEMPORAL (solo para probar): true abre todas las casillas sin validar la fecha
    * y permite ?reset en el sitio publicado. Volver a false antes de entregar.
    */
-  abrirTodo: true,
+  abrirTodo: false,
   /** Días con regalo dorado y cómo se llama cada uno. */
   especiales: {
     24: "Nochebuena",
